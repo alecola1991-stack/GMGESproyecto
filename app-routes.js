@@ -2,7 +2,7 @@
 (()=>{
 const slugs={inicio:'inicio',resumen:'asistencia',horario:'horario',calendario:'calendario',faltas:'faltas',clasevirtual:'aula',noticias:'noticias',ajustes:'ajustes',mas:'mas'};
 const panels=Object.fromEntries(Object.entries(slugs).map(([id,slug])=>[slug,id]));
-const courses={'tecnica-contable':'tc',cea:'cea',oac:'oac',ingles:'eng','itinerario-personal':'iti'},names={tc:'Técnica Contable',cea:'Comunicación Empresarial',oac:'Operaciones de Compraventa',eng:'Inglés Profesional',iti:'Itinerario Personal'};
+const courses={'tecnica-contable':'tc',cea:'cea',oac:'oac',ingles:'eng','itinerario-personal':'iti','empresa-administracion':'emp'},names={tc:'Técnica Contable',cea:'Comunicación Empresarial',oac:'Operaciones de Compraventa',eng:'Inglés Profesional',iti:'Itinerario Personal',emp:'Empresa y Administración'};
 const base=new URL(window.gmGesAppRoot||document.baseURI).pathname;
 let desired=window.gmGesInitialRoute||'inicio',applying=false,displayed=null;
 const original=switchTab;
